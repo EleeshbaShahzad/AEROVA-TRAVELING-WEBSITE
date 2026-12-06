@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plan your next journey with Aerovia Travel.">
+  <title>Book a Trip | Aerovia Travel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><img src="aerovia-logo.svg" alt="Aerovia Travel"></a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Book a trip</a>
+      <a href="Book-summary.html">Booking summary</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#booking">Plan your trip <span>↗</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> YOUR JOURNEY, THOUGHTFULLY PLANNED</p>
+        <h1>Make room for<br><em>somewhere new.</em></h1>
+        <p class="hero-text">From the first idea to the final boarding call, plan a trip that feels entirely yours.</p>
+        <a class="button button-pink" href="#booking">Start planning <span>→</span></a>
+        <div class="hero-note"><span class="note-icon">✦</span><span>Personalised journeys. Clear details. More to look forward to.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Travel inspiration illustration">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div><div class="art-plane">✈</div>
+        <div class="art-card"><span class="art-kicker">NEXT STOP</span><strong>Somewhere<br>beautiful.</strong><small>YOUR STORY STARTS HERE</small></div>
+        <div class="art-stamp">AV <span>✦</span> 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-strip"><div class="container trust-grid">
+    <div><strong>01</strong><span>Thoughtful planning</span></div>
+    <div><strong>02</strong><span>Flexible trip options</span></div>
+    <div><strong>03</strong><span>Support at every step</span></div>
+  </div></section>
+
+  <section class="booking-section section-pad" id="booking">
+    <div class="container booking-layout">
+      <div class="section-intro">
+        <p class="eyebrow"><span></span> LET'S GET YOU THERE</p>
+        <h2>Build your<br><em>next getaway.</em></h2>
+        <p>Share a few details and we'll put together an estimated trip summary. You can review everything before confirming with the agency.</p>
+        <div class="side-tip"><span>✦</span><div><strong>A little note</strong><p>Dates, destination and traveller details help us shape the right itinerary.</p></div></div>
+      </div>
+      <div class="form-card">
+        <div class="form-heading"><div><span class="step-label">TRIP REQUEST · 01</span><h3>Booking details</h3></div><span class="form-icon">✈</span></div>
+        <form id="bookingForm" novalidate>
+          <div class="form-section-title"><span>01</span><h4>Personal information</h4></div>
+          <div class="field-grid">
+            <label class="field field-full">Full name<input type="text" id="fullName" name="fullName" placeholder="e.g. Ayesha Khan" autocomplete="name" required></label>
+            <label class="field">Email address<input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+            <label class="field">Phone number<input type="tel" id="phone" name="phone" placeholder="+92 300 1234567" autocomplete="tel" required></label>
+            <label class="field field-full">CNIC / Passport number<input type="text" id="passport" name="passport" placeholder="Enter your document number" required></label>
+          </div>
+
+          <div class="form-section-title"><span>02</span><h4>Your journey</h4></div>
+          <div class="field-grid">
+            <label class="field">Departure city<select id="departure" name="departure" required><option value="">Choose city</option><option>Lahore</option><option>Islamabad</option><option>Karachi</option><option>Faisalabad</option><option>Multan</option><option>Peshawar</option></select></label>
+            <label class="field">Destination<select id="destination" name="destination" required><option value="">Choose destination</option><option value="Turkey">Turkey</option><option value="Saudi Arabia">Saudi Arabia</option><option value="Dubai">Dubai, UAE</option><option value="Malaysia">Malaysia</option><option value="United Kingdom">United Kingdom</option><option value="Thailand">Thailand</option><option value="Maldives">Maldives</option></select></label>
+            <label class="field">Departure date<input type="date" id="departureDate" name="departureDate" required></label>
+            <label class="field">Return date<input type="date" id="returnDate" name="returnDate" required></label>
+            <label class="field">Travellers<select id="travellers" name="travellers"><option value="1">1 traveller</option><option value="2" selected>2 travellers</option><option value="3">3 travellers</option><option value="4">4 travellers</option><option value="5">5 travellers</option><option value="6">6 travellers</option><option value="7">7 travellers</option><option value="8">8 travellers</option><option value="9">9 travellers</option><option value="10">10 travellers</option></select></label>
+            <label class="field">Travel class<select id="travelClass" name="travelClass"><option value="Economy">Economy</option><option value="Premium Economy">Premium economy</option><option value="Business">Business</option><option value="First">First class</option></select></label>
+          </div>
+
+          <div class="form-section-title"><span>03</span><h4>Make it yours</h4></div>
+          <div class="check-grid">
+            <label class="check-option"><input type="checkbox" name="services" value="Hotel booking"><span class="fake-check"></span><span><strong>Hotel booking</strong><small>Stay sorted</small></span></label>
+            <label class="check-option"><input type="checkbox" name="services" value="Airport pickup"><span class="fake-check"></span><span><strong>Airport pickup</strong><small>Easy arrival</small></span></label>
+            <label class="check-option"><input type="checkbox" name="services" value="Travel insurance"><span class="fake-check"></span><span><strong>Travel insurance</strong><small>Extra reassurance</small></span></label>
+            <label class="check-option"><input type="checkbox" name="services" value="Tour guide"><span class="fake-check"></span><span><strong>Local tour guide</strong><small>Explore more</small></span></label>
+          </div>
+          <label class="field">Special requests<textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Tell us about any preferences or requirements (optional)"></textarea></label>
+
+          <div class="form-section-title"><span>04</span><h4>Preferred payment method</h4></div>
+          <div class="payment-options">
+            <label><input type="radio" name="payment" value="Cash" checked><span>Cash</span></label>
+            <label><input type="radio" name="payment" value="Credit card"><span>Credit card</span></label>
+            <label><input type="radio" name="payment" value="Bank transfer"><span>Bank transfer</span></label>
+          </div>
+
+          <div class="estimate-panel"><div><span>YOUR TRIP ESTIMATE</span><small>Planning estimate only · final quote confirmed by our team</small></div><strong id="estimateValue">Select a destination</strong></div>
+          <p class="form-feedback" id="bookingFeedback" role="status" aria-live="polite"></p>
+          <div class="form-actions"><button class="button button-pink" type="submit">Create booking summary <span>→</span></button><button class="button button-light" type="reset">Clear form</button></div>
+          <p class="privacy-note">Your details stay in this browser demo. No payment is collected and no booking is sent to a server.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="closing-band"><div class="container closing-inner"><p class="eyebrow">THE WORLD IS OPEN</p><h2>Good trips begin with<br><em>a simple plan.</em></h2><a href="contact.html" class="text-link">Talk to our team <span>↗</span></a></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><img src="aerovia-logo.svg" alt="Aerovia Travel"><p>Thoughtful travel, from take-off to touchdown.</p><span>© 2026 Aerovia Travel. Demo website.</span></div></footer>
+</body>
+</html>

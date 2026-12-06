@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Your Aerovia Travel booking summary">
+<title>Booking Summary | Aerovia Travel</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav-wrap">
+<a class="brand" href="index.html">
+    <img src="aerovia-logo.svg" alt="Aerovia Travel"></a>
+<button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html">Book a trip</a>
+    <a class="active" href="Book-summary.html">Booking summary</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<a class="nav-cta" href="index.html#booking">Plan your trip <span>↗</span></a>
+</div>
+</header>
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <p class="eyebrow"><span></span> YOUR TRIP AT A GLANCE</p>
+            <h1>Booking <em>summary.</em></h1><p>Review the details saved from your booking form.</p></div></section>
+<section class="section-pad"><div class="container summary-wrap">
+<div class="summary-status"><span class="status-dot"></span><div><strong id="summaryStatus">No booking saved yet</strong><small id="summarySubtext">Complete the trip form to create a summary here.</small></div></div>
+<div id="summaryContent" class="summary-grid">
+<article class="summary-card"><span class="step-label">TRAVELLER</span><h3>Passenger information</h3><dl id="passengerDetails"><dt>Status</dt><dd>No details yet</dd></dl></article>
+<article class="summary-card"><span class="step-label">ITINERARY</span><h3>Travel details</h3><dl id="travelDetails"><dt>Status</dt><dd>No details yet</dd></dl></article>
+<article class="summary-card"><span class="step-label">PREFERENCES</span><h3>Services & payment</h3><dl id="serviceDetails"><dt>Status</dt><dd>No details yet</dd></dl></article>
+<article class="summary-card total-card"><span class="step-label">ESTIMATED COST</span><h3 id="summaryTotal">—</h3><p>Indicative estimate only. Final pricing and availability must be confirmed by the agency.</p></article>
+</div>
+<div class="summary-actions"><a class="button button-pink" href="index.html#booking">Edit trip details <span>→</span></a><button class="button button-light" id="clearBooking" type="button">Clear saved demo booking</button></div>
+<p class="privacy-note">This page reads demo booking data from this browser's local storage. It is not a confirmed reservation.</p>
+</div></section></main>
+<footer class="site-footer"><div class="container footer-inner"><img src="aerovia-logo.svg" alt="Aerovia Travel"><p>Thoughtful travel, from take-off to touchdown.</p><span>© 2026 Aerovia Travel. Demo website.</span></div></footer>
+</body></html>
